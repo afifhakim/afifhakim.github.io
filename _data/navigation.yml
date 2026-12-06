@@ -22,6 +22,12 @@ main:
 
   - title: "Research Vacancy"
     url: /vacantresearch/
+
+  - title: "Paparan"
+    url: /paparan/
+
+  - title: "Cek Skripsi"
+    url: /cek-skripsi/
     
   - title: "CV"
     url: /cv/
