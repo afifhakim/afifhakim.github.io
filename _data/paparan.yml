@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# DAFTAR FILE PAPARAN / PRESENTASI YANG BISA DIUNDUH
+# Ditampilkan di halaman /paparan/ (_pages/paparan.md).
+#
+# Cara menambah file:
+#   1. File kecil (< 20 MB): taruh di  files/paparan/  lalu isi
+#        file: /files/paparan/nama-file.pdf
+#   2. File besar (PPTX, video): unggah ke Google Drive / OneDrive, set
+#      "Siapa saja yang memiliki link", lalu isi
+#        url: https://drive.google.com/...
+#
+# Field:
+#   judul      (wajib)  Judul paparan
+#   kategori   (wajib)  Bebas, mis. Kuliah | Seminar | Workshop | Panduan | Pengabdian
+#   acara               Mata kuliah / nama acara
+#   tanggal             YYYY-MM-DD (diurutkan terbaru di atas)
+#   deskripsi           Ringkasan 1–2 kalimat
+#   file / url          Salah satu wajib diisi
+#   format              PDF | PPTX | DOCX | ZIP ... (otomatis dari ekstensi jika kosong)
+#   ukuran              mis. "2.4 MB" (opsional)
+# ─────────────────────────────────────────────────────────────────────────────
+
+- judul: Panduan Tugas Akhir Institut Teknologi Kalimantan
+  kategori: Panduan
+  acara: Pusat Penjaminan Mutu ITK
+  tanggal: 2020-07-01
+  deskripsi: Acuan format proposal dan laporan TA (tata letak, sistematika, sitasi Harvard). Dasar aturan pada fitur Cek Skripsi.
+  url: https://me.itk.ac.id/asset/backend/upload/ckeditor/files/Panduan%20Tugas%20Akhir(1).pdf
+  format: PDF
+
+# Contoh entri (hapus tanda # untuk mengaktifkan):
+# - judul: Production Activity Control
+#   kategori: Kuliah
+#   acara: Perencanaan dan Pengendalian Produksi (PPC)
+#   tanggal: 2026-11-20
+#   deskripsi: Materi minggu ke-12 — dispatching, input/output control.
+#   file: /files/paparan/ppc-pac.pdf
+#
+# - judul: Pemodelan Banjir 2D dengan HEC-RAS
+#   kategori: Workshop
+#   acara: Perangkat Lunak Teknik Sipil
+#   tanggal: 2026-10-05
+#   url: https://drive.google.com/file/d/XXXX/view
+#   format: PPTX
+#   ukuran: 18 MB
