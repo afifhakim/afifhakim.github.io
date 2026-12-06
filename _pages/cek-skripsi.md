@@ -17,6 +17,7 @@ html[data-theme="dark"] .cks{--bd:#334155;--bg:#0f172a;--mut:#94a3b8;--acc:#60a5
 .cks-drop.is-over,.cks-drop:hover{border-color:var(--acc)}
 .cks-drop b{color:var(--acc)}
 .cks-drop small{display:block;color:var(--mut);margin-top:.35rem}
+.cks-drop input[type="file"]{display:none!important}
 .cks-out{margin-top:1.5rem}
 .cks-sum{display:flex;gap:1rem;align-items:center;border:1px solid var(--bd);border-radius:.9rem;padding:1rem;background:var(--bg)}
 .cks-score{--p:0;width:72px;height:72px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--bd) 0)}
